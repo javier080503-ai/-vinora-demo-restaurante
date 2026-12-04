@@ -1,0 +1,178 @@
+﻿{
+    "ui":  {
+               "skip":  "Vai al contenuto",
+               "language":  "Lingua",
+               "demo":  "DEMO · Ristorante immaginario creato da Vinora Soluciones",
+               "welcomeLabel":  "BENVENUTI A TAVOLA",
+               "homeGreeting":  "Un posto per\u003cbr\u003e\u003cem\u003egustare insieme.\u003c/em\u003e",
+               "homeMenuLabel":  "SAPORI DELLA CASA",
+               "homeMenu":  "Esplora il nostro menù",
+               "homeMenuText":  "Scopri qualcosa di delizioso.",
+               "homePromoLabel":  "DA CONDIVIDERE",
+               "homeAboutLabel":  "LA NOSTRA ESSENZA",
+               "homeAbout":  "Chi siamo",
+               "menu":  "Menù",
+               "promos":  "Offerte",
+               "reviews":  "Recensioni Google",
+               "locationShort":  "Dove siamo",
+               "contactNav":  "Contatti e social ↗",
+               "locationNav":  "Indirizzo e orari ↗",
+               "backHome":  "← Home",
+               "backMenu":  "← Torna al menù",
+               "menuLabel":  "TI ASPETTA QUALCOSA DI BUONO",
+               "menuTitle":  "Il nostro menù\u003cspan\u003e.\u003c/span\u003e",
+               "menuNote":  "Da gustare\u003cbr\u003esenza fretta",
+               "searchLabel":  "Cerca nel menù",
+               "searchPlaceholder":  "Piatti, ingredienti...",
+               "priceNote":  "Prezzi dimostrativi in pesos messicani. Chiedi informazioni su ingredienti e allergeni.",
+               "promosLabel":  "DA CONDIVIDERE",
+               "promosTitle":  "Una bella occasione\u003cspan\u003e.\u003c/span\u003e",
+               "promoDisclaimer":  "Offerte immaginarie a scopo dimostrativo.",
+               "wifiLabel":  "SENTITI A CASA",
+               "wifiIntro":  "Connettiti alla nostra rete ospiti dimostrativa.",
+               "network":  "RETE",
+               "password":  "PASSWORD",
+               "copy":  "Copia la password ↗",
+               "visitLabel":  "SAREMO FELICI DI ACCOGLIERTI",
+               "visitTitle":  "Dove siamo\u003cspan\u003e.\u003c/span\u003e",
+               "visitDemo":  "Informazioni immaginarie. L\u0027indirizzo non corrisponde a un ristorante reale.",
+               "hours":  "Orari",
+               "hoursText":  "Da martedì a domenica\u003cbr\u003e13:00 — 22:00\u003cbr\u003eChiuso il lunedì",
+               "address":  "Indirizzo di esempio",
+               "addressText":  "Via Esempio 123\u003cbr\u003eCittà del Messico, Messico",
+               "mapPending":  "Mappa · collegamento da configurare",
+               "storyLabel":  "LA NOSTRA STORIA",
+               "storyTitle":  "A ogni tavola\u003cbr\u003e\u003cem\u003ec\u0027è una storia.\u003c/em\u003e",
+               "storyText":  "Maíz de Luna è un ristorante immaginario ispirato ai lunghi pasti, ai mercati e alla creatività della cucina messicana. Una cucina conviviale che celebra le cose semplici.",
+               "storyLink":  "Torna al menù ↗",
+               "socialLabel":  "RESTIAMO IN CONTATTO",
+               "socialTitle":  "La conversazione\u003cbr\u003e\u003cem\u003econtinua.\u003c/em\u003e",
+               "phone":  "Telefono di esempio",
+               "whatsappPending":  "WhatsApp · da configurare",
+               "homeNav":  "Home",
+               "contact":  "Contatti",
+               "footerDemo":  "Un\u0027esperienza dimostrativa creata da Vinora Soluciones.",
+               "adminLink":  "Amministrazione dimostrativa ↗",
+               "configure":  "Da configurare",
+               "ingredients":  "Ingredienti di esempio",
+               "copied":  "Password copiata.",
+               "copyFailed":  "Impossibile copiare. Seleziona la password e copiala manualmente.",
+               "details":  "Vedi dettaglio",
+               "missing":  "Piatto non trovato.",
+               "open":  "Apri",
+               "loadError":  "Impossibile caricare il menù. Usa un server locale.",
+               "noResults":  "Nessun risultato. Prova un altro termine.",
+               "quantityExample":  "Quantità indicativa fittizia",
+               "allCategories":  "Tutte",
+               "categoryLabel":  "Categorie del menù",
+               "mapOpen":  "Apri la mappa",
+               "navLabel":  "Navigazione principale",
+               "sectionsLabel":  "Sezioni",
+               "shortcutsLabel":  "Collegamenti rapidi",
+               "brandSubtitle":  "CUCINA MESSICANA"
+           },
+    "categories":  {
+                       "entradas":  "Antipasti",
+                       "fuertes":  "Piatti principali",
+                       "especialidades":  "Specialità",
+                       "bebidas":  "Bevande",
+                       "postres":  "Dolci"
+                   },
+    "products":  {
+                     "esquites":  [
+                                      "Esquites della casa",
+                                      "Mais grigliato, maionese al lime e formaggio fresco.",
+                                      "Mais, lime, formaggio e peperoncino."
+                                  ],
+                     "guacamole":  [
+                                       "Guacamole di stagione",
+                                       "Avocado, erbe fresche e croccanti tortilla chips.",
+                                       "Avocado, cipolla, coriandolo e lime."
+                                   ],
+                     "sopes":  [
+                                   "Sopes del comal",
+                                   "Focaccine di mais dorate con fagioli e insalata fresca.",
+                                   "Mais, fagioli, lattuga e panna."
+                               ],
+                     "tacos":  [
+                                   "Tacos di funghi al pastor",
+                                   "Funghi speziati, ananas alla griglia e salsa verde.",
+                                   "Funghi, ananas, mais e peperoncini."
+                               ],
+                     "pollo":  [
+                                   "Pollo della milpa",
+                                   "Pollo arrosto con verdure e salsa abbrustolita.",
+                                   "Pollo, zucca, pomodoro e spezie."
+                               ],
+                     "enchiladas":  [
+                                        "Enchiladas verdi",
+                                        "Tortillas ripiene di pollo, salsa verde e panna.",
+                                        "Mais, pollo, tomatillo e panna."
+                                    ],
+                     "pescado":  [
+                                     "Pesce all\u0027achiote",
+                                     "Pesce al forno con riso e agrumi.",
+                                     "Pesce, achiote, riso e arancia."
+                                 ],
+                     "mole":  [
+                                  "Mole della luna",
+                                  "Mole della casa con pollo e riso aromatico.",
+                                  "Peperoncini, cacao, sesamo e pollo."
+                              ],
+                     "pibil":  [
+                                   "Cochinita a cottura lenta",
+                                   "Maiale marinato con cipolla rossa e tortillas.",
+                                   "Maiale, achiote, arancia e cipolla."
+                               ],
+                     "coliflor":  [
+                                      "Cavolfiore alla brace",
+                                      "Cavolfiore arrostito con pipián verde e semi.",
+                                      "Cavolfiore, semi di zucca, erbe e peperoncino."
+                                  ],
+                     "agua":  [
+                                  "Acqua fresca all\u0027ibisco",
+                                  "Infuso di ibisco, lime e un tocco di zucchero.",
+                                  "Ibisco, acqua, lime e zucchero."
+                              ],
+                     "horchata":  [
+                                      "Horchata alla cannella",
+                                      "Bevanda cremosa di riso alla cannella.",
+                                      "Riso, cannella, acqua e zucchero."
+                                  ],
+                     "limonada":  [
+                                      "Limonata alla menta",
+                                      "Lime appena spremuto e menta fresca.",
+                                      "Lime, menta, acqua e zucchero."
+                                  ],
+                     "cafe":  [
+                                  "Caffè de olla",
+                                  "Caffè aromatico con cannella e zucchero di canna.",
+                                  "Caffè, cannella e zucchero di canna."
+                              ],
+                     "flan":  [
+                                  "Flan alla vaniglia",
+                                  "Flan vellutato con caramello fatto in casa.",
+                                  "Latte, uovo, vaniglia e zucchero."
+                              ],
+                     "churros":  [
+                                     "Churros da condividere",
+                                     "Churros caldi con zucchero e cioccolato.",
+                                     "Farina, cannella, zucchero e cioccolato."
+                                 ],
+                     "arroz":  [
+                                   "Riso al latte",
+                                   "Riso cremoso con cannella e scorza d\u0027arancia.",
+                                   "Riso, latte, cannella e arancia."
+                               ]
+                 },
+    "promotions":  {
+                       "mesa":  [
+                                    "Insieme a tavola",
+                                    "Guacamole e acque fresche per accompagnare il pasto."
+                                ],
+                       "dulce":  [
+                                     "Un dolce finale",
+                                     "Condividi i churros e concludi con un caffè de olla."
+                                 ]
+                   }
+}

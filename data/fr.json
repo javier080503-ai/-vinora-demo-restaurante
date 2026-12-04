@@ -1,0 +1,178 @@
+﻿{
+    "ui":  {
+               "skip":  "Aller au contenu",
+               "language":  "Langue",
+               "demo":  "DÉMO · Restaurant fictif créé par Vinora Soluciones",
+               "welcomeLabel":  "BIENVENUE À TABLE",
+               "homeGreeting":  "Un lieu pour\u003cbr\u003e\u003cem\u003esavourer ensemble.\u003c/em\u003e",
+               "homeMenuLabel":  "SAVEURS DE LA MAISON",
+               "homeMenu":  "Explorer notre carte",
+               "homeMenuText":  "Découvrez de quoi vous régaler.",
+               "homePromoLabel":  "À PARTAGER",
+               "homeAboutLabel":  "NOTRE UNIVERS",
+               "homeAbout":  "Notre histoire",
+               "menu":  "Carte",
+               "promos":  "Offres",
+               "reviews":  "Avis Google",
+               "locationShort":  "Adresse",
+               "contactNav":  "Contact et réseaux ↗",
+               "locationNav":  "Adresse et horaires ↗",
+               "backHome":  "← Accueil",
+               "backMenu":  "← Retour à la carte",
+               "menuLabel":  "UN DÉLICE VOUS ATTEND",
+               "menuTitle":  "Notre carte\u003cspan\u003e.\u003c/span\u003e",
+               "menuNote":  "À savourer\u003cbr\u003esans se presser",
+               "searchLabel":  "Rechercher dans la carte",
+               "searchPlaceholder":  "Plats, ingrédients...",
+               "priceNote":  "Prix de démonstration en pesos mexicains. Renseignez-vous sur les ingrédients et allergènes.",
+               "promosLabel":  "À PARTAGER",
+               "promosTitle":  "Une belle occasion\u003cspan\u003e.\u003c/span\u003e",
+               "promoDisclaimer":  "Offres fictives à des fins de démonstration.",
+               "wifiLabel":  "COMME À LA MAISON",
+               "wifiIntro":  "Connectez-vous à notre réseau invité de démonstration.",
+               "network":  "RÉSEAU",
+               "password":  "MOT DE PASSE",
+               "copy":  "Copier le mot de passe ↗",
+               "visitLabel":  "AU PLAISIR DE VOUS ACCUEILLIR",
+               "visitTitle":  "Nous trouver\u003cspan\u003e.\u003c/span\u003e",
+               "visitDemo":  "Informations fictives. Cette adresse ne correspond pas à un vrai restaurant.",
+               "hours":  "Horaires",
+               "hoursText":  "Du mardi au dimanche\u003cbr\u003e13 h — 22 h\u003cbr\u003eFermé le lundi",
+               "address":  "Adresse fictive",
+               "addressText":  "123, rue Exemple\u003cbr\u003eMexico, Mexique",
+               "mapPending":  "Plan · lien à configurer",
+               "storyLabel":  "NOTRE HISTOIRE",
+               "storyTitle":  "Chaque table raconte\u003cbr\u003e\u003cem\u003eune histoire.\u003c/em\u003e",
+               "storyText":  "Maíz de Luna est un restaurant fictif inspiré des repas qui s\u0027attardent, des marchés et de la créativité de la cuisine mexicaine. Une cuisine conviviale pour célébrer les choses simples.",
+               "storyLink":  "Retour à la carte ↗",
+               "socialLabel":  "RESTONS EN CONTACT",
+               "socialTitle":  "La conversation\u003cbr\u003e\u003cem\u003econtinue.\u003c/em\u003e",
+               "phone":  "Téléphone fictif",
+               "whatsappPending":  "WhatsApp · à configurer",
+               "homeNav":  "Accueil",
+               "contact":  "Contact",
+               "footerDemo":  "Une expérience de démonstration créée par Vinora Soluciones.",
+               "adminLink":  "Administration de démonstration ↗",
+               "configure":  "À configurer",
+               "ingredients":  "Ingrédients de démonstration",
+               "copied":  "Mot de passe copié.",
+               "copyFailed":  "Copie impossible. Sélectionnez le mot de passe et copiez-le manuellement.",
+               "details":  "Voir le détail",
+               "missing":  "Plat introuvable.",
+               "open":  "Ouvrir",
+               "loadError":  "Impossible de charger la carte. Utilisez un serveur local.",
+               "noResults":  "Aucun résultat. Essayez un autre terme.",
+               "quantityExample":  "Quantité indicative fictive",
+               "allCategories":  "Toutes",
+               "categoryLabel":  "Catégories de la carte",
+               "mapOpen":  "Ouvrir le plan",
+               "navLabel":  "Navigation principale",
+               "sectionsLabel":  "Rubriques",
+               "shortcutsLabel":  "Accès rapides",
+               "brandSubtitle":  "CUISINE MEXICAINE"
+           },
+    "categories":  {
+                       "entradas":  "Entrées",
+                       "fuertes":  "Plats",
+                       "especialidades":  "Spécialités",
+                       "bebidas":  "Boissons",
+                       "postres":  "Desserts"
+                   },
+    "products":  {
+                     "esquites":  [
+                                      "Esquites maison",
+                                      "Maïs grillé, mayonnaise au citron vert et fromage frais.",
+                                      "Maïs, citron vert, fromage et piment."
+                                  ],
+                     "guacamole":  [
+                                       "Guacamole de saison",
+                                       "Avocat, herbes fraîches et chips de tortilla croustillantes.",
+                                       "Avocat, oignon, coriandre et citron vert."
+                                   ],
+                     "sopes":  [
+                                   "Sopes du comal",
+                                   "Galettes de maïs dorées aux haricots et salade fraîche.",
+                                   "Maïs, haricots, laitue et crème."
+                               ],
+                     "tacos":  [
+                                   "Tacos de champignons al pastor",
+                                   "Champignons épicés, ananas grillé et salsa verte.",
+                                   "Champignons, ananas, maïs et piments."
+                               ],
+                     "pollo":  [
+                                   "Poulet de la milpa",
+                                   "Poulet rôti aux légumes et salsa grillée.",
+                                   "Poulet, courge, tomate et épices."
+                               ],
+                     "enchiladas":  [
+                                        "Enchiladas vertes",
+                                        "Tortillas au poulet, salsa verte et crème.",
+                                        "Maïs, poulet, tomatille et crème."
+                                    ],
+                     "pescado":  [
+                                     "Poisson à l\u0027achiote",
+                                     "Poisson au four avec riz et agrumes.",
+                                     "Poisson, achiote, riz et orange."
+                                 ],
+                     "mole":  [
+                                  "Mole de la lune",
+                                  "Mole maison avec poulet et riz parfumé.",
+                                  "Piments, cacao, sésame et poulet."
+                              ],
+                     "pibil":  [
+                                   "Cochinita mijotée",
+                                   "Porc mariné, oignon rouge et tortillas.",
+                                   "Porc, achiote, orange et oignon."
+                               ],
+                     "coliflor":  [
+                                      "Chou-fleur grillé",
+                                      "Chou-fleur rôti, pipián vert et graines.",
+                                      "Chou-fleur, graines de courge, herbes et piment."
+                                  ],
+                     "agua":  [
+                                  "Eau fraîche à l\u0027hibiscus",
+                                  "Infusion d\u0027hibiscus, citron vert et une touche de sucre.",
+                                  "Hibiscus, eau, citron vert et sucre."
+                              ],
+                     "horchata":  [
+                                      "Horchata à la cannelle",
+                                      "Boisson crémeuse au riz et à la cannelle.",
+                                      "Riz, cannelle, eau et sucre."
+                                  ],
+                     "limonada":  [
+                                      "Citronnade à la menthe",
+                                      "Citron vert pressé et menthe fraîche.",
+                                      "Citron vert, menthe, eau et sucre."
+                                  ],
+                     "cafe":  [
+                                  "Café de olla",
+                                  "Café parfumé à la cannelle et au sucre de canne.",
+                                  "Café, cannelle et sucre de canne."
+                              ],
+                     "flan":  [
+                                  "Flan à la vanille",
+                                  "Flan onctueux au caramel maison.",
+                                  "Lait, œuf, vanille et sucre."
+                              ],
+                     "churros":  [
+                                     "Churros à partager",
+                                     "Churros chauds au sucre et chocolat.",
+                                     "Farine, cannelle, sucre et chocolat."
+                                 ],
+                     "arroz":  [
+                                   "Riz au lait",
+                                   "Riz crémeux, cannelle et zeste d\u0027orange.",
+                                   "Riz, lait, cannelle et orange."
+                               ]
+                 },
+    "promotions":  {
+                       "mesa":  [
+                                    "Ensemble à table",
+                                    "Guacamole et eaux fraîches pour prolonger le repas."
+                                ],
+                       "dulce":  [
+                                     "Une fin sucrée",
+                                     "Partagez des churros et terminez avec un café de olla."
+                                 ]
+                   }
+}
