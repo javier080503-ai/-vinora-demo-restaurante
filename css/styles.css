@@ -21,3 +21,32 @@
 /* Leave the full tile width available for translated titles on small phones. */
 .home-view .tile:not(.tile-menu) .tile-content{max-width:100%;padding-right:.8rem}
 .home-view .tile:not(.tile-menu)>b{top:10px;bottom:auto}
+/* Compact mobile views and accessible modal */
+.wifi-view.section,.review-view.section,[data-view=ubicacion].section,[data-view=contacto].section{padding:1rem 6% 2rem}
+.wifi-view .back,.review-view .back,[data-view=ubicacion] .back,[data-view=contacto] .back{margin:0 0 .45rem!important}
+.wifi-view .eyebrow,.review-view .eyebrow,[data-view=ubicacion] .eyebrow,[data-view=contacto] .eyebrow{margin-bottom:.45rem}
+.wifi-view h1,.review-view h1,[data-view=ubicacion] h1,[data-view=contacto] h1{font-size:clamp(2rem,7vw,3rem)!important}
+.wifi-view p,.review-view p,[data-view=ubicacion] p,[data-view=contacto] p{margin:.4rem 0;font-size:.8rem}
+.wifi-card{margin-top:.65rem;padding:.85rem 1rem}
+.wifi-card-head{gap:.6rem}.wifi-symbol{font-size:1.8rem;line-height:1}
+.wifi-secret{margin-top:.45rem;padding-top:.45rem}
+.qr-block{margin:.5rem 0}.qr-block svg{display:block;width:min(150px,42vw);height:auto;margin:auto;background:#fff}.qr-block p{margin:.25rem auto;font-size:.7rem}
+.wifi-buttons{gap:.4rem}.wifi-buttons .button{min-height:44px;padding:.55rem}
+#copy-status,#review-status{min-height:1.2em;margin:.2rem 0;font-size:.7rem}
+.review-card{margin:.3rem auto;padding:1rem}.review-icon{width:44px;height:44px;margin:0 auto .45rem;background:transparent}.review-icon svg{width:38px;height:38px}
+.review-rating{border:0;padding:0;margin:.35rem 0}.review-rating legend{font-size:.7rem;margin:auto}
+.review-stars{display:flex;justify-content:center;gap:.25rem;font-size:1.9rem;line-height:1}.review-stars label{min-width:44px;min-height:44px;display:grid;place-items:center;cursor:pointer;color:#b8aa97}.review-stars input{position:absolute;opacity:0}.review-stars label:has(input:checked),.review-stars label:has(input:checked)~label{color:#ae633e}.review-stars input:focus-visible+span{outline:3px solid #d47a4e}
+.review-label{display:block;text-align:left;font-size:.75rem;font-weight:bold}.review-label textarea{display:block;width:100%;min-height:58px;resize:vertical;border:1px solid #c9c4b8;border-radius:10px;padding:.5rem;font:inherit}.review-card .button{min-height:44px;margin-top:.4rem;padding:.55rem .85rem}.review-card .fine{font-size:.68rem}
+.map-demo{min-height:130px;margin:.6rem 0 0}.visit-grid{margin-top:.7rem;padding-top:.6rem;gap:.6rem}.map-actions{gap:.3rem}.map-actions .button,.pending-pill{min-height:44px;padding:.5rem;font-size:.7rem}
+[data-view=contacto].social{gap:.5rem}.social-list{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.social-list>a,.social-list>div{margin:0;padding:.5rem;font-size:.85rem;min-width:0}.social-identity{gap:.4rem;min-width:0}.social-identity img{width:30px;height:30px;flex:none}.social-list small{font-size:.57rem}.contact-row{margin:.5rem 0!important;padding-top:.4rem}.contact-location{padding:.6rem 0}
+dialog.detail-view:not([hidden]){max-width:none;max-height:none;border:0;inset:64px 0 calc(82px + env(safe-area-inset-bottom));width:100%;margin:0;animation:detail-enter .18s ease-out}
+dialog.detail-view::backdrop{background:#17231b99}
+.detail-extra{background:#f4eee4;border-radius:14px;padding:.65rem .85rem;margin:.6rem 0;font-size:.8rem}.detail-extra p{margin:.3rem 0}.detail-extra small{color:var(--muted)}
+@keyframes detail-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:700px){dialog.detail-view:not([hidden]){width:min(100%,700px);left:50%;right:auto;transform:translateX(-50%);animation:none}}
+@media(prefers-reduced-motion:reduce){dialog.detail-view:not([hidden]){animation:none}}
+@media(max-width:360px){.social-list{grid-template-columns:1fr 1fr}.social-identity{font-size:.72rem}.social-list small{font-size:.55rem}}
+.review-stars label:has(input:checked)~label{color:#b8aa97}.review-stars label:has(~label input:checked){color:#ae633e}
+.social-list>a,.social-list>div{display:grid;grid-template-columns:minmax(0,1fr);gap:.15rem}
+.social-list small{margin-left:38px}
+[data-view=contacto] .contact-row [data-link=whatsapp]{display:none}
