@@ -1,0 +1,4 @@
+﻿# Las copias locales pueden contener información introducida en la demostración.
+vinora-respaldo-local*.json
+.env
+.env.*

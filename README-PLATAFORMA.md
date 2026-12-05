@@ -12,8 +12,16 @@ El catálogo parte de los JSON existentes y sus cambios se almacenan en `localSt
 
 ## Estado de implementación
 
-La ampliación aún necesita pruebas integrales antes de publicar. El panel nuevo cubre las operaciones principales, pero quedan pendientes filtros y edición completa de reservas, fotografía adicional y vista previa inmediata, exportación/restablecimiento de la nueva estructura, información completa del negocio, traducciones completas de la nueva interfaz, y pruebas de imágenes y de todos los flujos en dispositivos. La gestión previa en `admin.html` conserva la edición local del Wi-Fi. No se debe tratar esta versión como un sistema listo para operación real.
+La ampliación aún necesita pruebas integrales antes de publicar. El panel nuevo cubre las operaciones principales, pero quedan pendientes filtros y edición completa de reservas, fotografías adicionales por producto, restauración automática de respaldos, traducciones completas de la nueva interfaz y pruebas de todos los flujos en dispositivos físicos. La gestión previa en `admin.html` conserva la edición local del Wi-Fi. No se debe tratar esta versión como un sistema listo para operación real.
 
 ## Preparar GitHub Pages
 
 Cuando las pruebas pendientes estén completas, revisa el contenido de `demo-publica` y su repositorio Git independiente, comprueba `git status` y los cambios, y publica esa carpeta como raíz de un repositorio estático. En GitHub, selecciona **Settings → Pages → Deploy from a branch**, la rama publicada y la carpeta `/ (root)`; guarda y espera la URL que muestra Pages. No se ha ejecutado `git push` ni se ha desplegado nada durante esta preparación. Comprueba la portada, `mesa.html`, las rutas hash y las imágenes desde un teléfono antes de actualizar placas NFC/QR.
+
+## Conservación y copia de datos
+
+Esta iteración añade únicamente campos opcionales a `business.content` dentro de `vinora-platform-v1`. La lectura combina la configuración existente con valores predeterminados, sin cambiar identificadores ni escribir migraciones automáticas. El catálogo mantiene `vinora-maiz-demo-v1`; las fotografías siguen en `vinora-demo-media` de IndexedDB. Se conservan las traducciones guardadas al editar los campos en español. Los productos y categorías incluidos en los datos originales se archivan para que no reaparezcan al cargar los datos semilla; las referencias históricas de pedidos y reservas no se eliminan.
+
+Antes de una edición importante, abre **Gestión → Negocio → Descargar copia local** en el navegador que contiene los datos. Se descarga un JSON con las estructuras y las fotografías de ese navegador. Consérvalo fuera de un repositorio público: puede incluir los datos introducidos en la demostración. La restauración automática de ese archivo todavía no está implementada; la copia es una medida de recuperación y no sincroniza dispositivos. No se deben introducir datos personales reales.
+
+El panel no conecta Google Analytics: sus indicadores y gráficas utilizan únicamente solicitudes locales y la sección de Analytics indica que está pendiente de una integración privada.
