@@ -9,3 +9,12 @@ body[data-mode=admin]{background:#f3f1ec;color:#26382e}body[data-mode=admin] .ad
 @media(max-width:520px){body[data-mode=admin] .editor-grid{grid-template-columns:1fr}body[data-mode=admin] .product-card img.preview{width:72px;height:72px}body[data-mode=admin] .product-card{gap:.6rem}body[data-mode=admin] .small-button{padding:.6rem}body[data-mode=admin] .admin-header{padding:3.7rem 1rem 1.5rem}body[data-mode=admin] .inline-form{display:block}body[data-mode=admin] .inline-form button{margin:0}.visit-info{grid-template-columns:1fr}}
 @media(min-width:700px){.visit-info{grid-template-columns:repeat(2,minmax(0,1fr))}}
 body[data-mode=admin] .product-card[hidden]{display:none}
+/* Grupos del formulario de negocio */
+body[data-mode=admin] .business-group{border:1px solid #e1ddd4;border-radius:12px;margin:.65rem 0;background:#fffdf9}
+body[data-mode=admin] .business-group summary{cursor:pointer;padding:1rem;font-weight:700;color:#284131}
+body[data-mode=admin] .business-group-body{padding:0 1rem 1rem}
+body[data-mode=admin] .business-field{min-width:0;margin:.25rem 0 .7rem}
+body[data-mode=admin] .business-field label{margin:.35rem 0}
+body[data-mode=admin] .business-field small,body[data-mode=admin] .business-note{display:block;color:#627064;font-size:.78rem;line-height:1.4}
+body[data-mode=admin] .business-view{display:inline-flex;min-height:44px;align-items:center;color:#375e42;font-size:.82rem;font-weight:700;text-decoration:underline}
+body[data-mode=admin] .business-save{margin-top:1rem}

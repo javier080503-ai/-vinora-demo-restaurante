@@ -1,4 +1,4 @@
-﻿import {loadData,saveData,images} from '../js/data.js';
+﻿import {loadData,saveData,images} from '../js/data.js?v=20261204-3';
 const KEY='vinora-platform-v1';
 const seed={version:1,orders:[],reservations:[],notifications:[],eventTypes:['Comida casual','Cumpleaños','Aniversario','Reunión familiar','Reunión de trabajo','Celebración especial','Otro'].map((name,i)=>({id:'event-'+i,name,active:true})),business:{name:'Maíz de Luna',capacity:40,opening:'13:00',closing:'22:00',closedDays:[1]}};
 export const uid=prefix=>prefix+'-'+(crypto.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10));
