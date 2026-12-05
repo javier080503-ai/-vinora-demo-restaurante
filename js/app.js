@@ -1,4 +1,4 @@
-import {loadData, images, fallback, escapeHTML as esc} from './data.js?v=20261204-refino1';
+import {loadData, images, fallback, escapeHTML as esc} from './data.js?v=20261204-platform1';
 const $ = s => document.querySelector(s);
 const original = Object.fromEntries([...document.querySelectorAll('[data-t]')].map(el => [el.dataset.t, el.innerHTML]));
 const extra={
@@ -10,11 +10,11 @@ let data, dictionaries={}, links={}, premium={ui:{},promotions:{}}, refinement={
 try { const saved=localStorage.getItem('vinora-language');if(['es','en','fr','it'].includes(saved))lang=saved; } catch {}
 const t=key=>refinement[lang]?.[key]??premium.ui?.[lang]?.[key]??(lang==='es'?(original[key]??extra.es[key]??key):(dictionaries[lang]?.ui?.[key]??extra[lang]?.[key]??extra.en[key]??original[key]??key));
 const money=n=>Number(n).toLocaleString(({es:'es-MX',en:'en-US',fr:'fr-FR',it:'it-IT'})[lang],{maximumFractionDigits:2});
-function categoryName(c){return dictionaries[lang]?.categories?.[c.id]||c[lang]||c.es;}
-function field(p,key){const idx={name:0,description:1,ingredients:2}[key];return dictionaries[lang]?.products?.[p.id]?.[idx]??p[key]?.[lang]??p[key]?.es??'';}
-function promotionField(p,key){const idx=key==='title'?0:1;return dictionaries[lang]?.promotions?.[p.id]?.[idx]??p[key]?.[lang]??p[key]?.es??'';}
+function categoryName(c){return c[lang]||dictionaries[lang]?.categories?.[c.id]||c.es;}
+function field(p,key){const idx={name:0,description:1,ingredients:2}[key];return p[key]?.[lang]??dictionaries[lang]?.products?.[p.id]?.[idx]??p[key]?.es??'';}
+function promotionField(p,key){const idx=key==='title'?0:1;return p[key]?.[lang]??dictionaries[lang]?.promotions?.[p.id]?.[idx]??p[key]?.es??'';}
 function quantity(p){const value=p.quantity;return value?(value==='3'?`3 ${piece[lang]}`:value):'';}
-function photo(p){return `<img src="${esc(images[p.image] || fallback)}" alt="" loading="lazy">`;}
+function photo(p){return `<img src="${esc(p.photoUrl || images[p.image] || fallback)}" alt="" loading="lazy">`;}
 function imageFallbacks(root){root.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{if(!img.src.endsWith('/food-fallback.svg'))img.src=fallback;}));}
 function safeLink(key){try{const url=new URL(links[key]);if(!['https:','http:'].includes(url.protocol))return '';if(key==='reviews'&&!/(^|.)google.(com|[a-z]{2}|com.[a-z]{2})$|^maps.app.goo.gl$|^g.page$/i.test(url.hostname))return '';return url.href;}catch{return '';}}
 function renderLinks(){
@@ -29,9 +29,9 @@ for(const [id,key,label] of [['maps','mapPending',t('mapOpen')],['whatsapp','wha
 const normalize=value=>String(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().trim();
 function renderProducts(){
  if(!data)return;
- $('#categories').innerHTML=data.categories.map(c=>`<button type="button" data-category="${esc(c.id)}" aria-pressed="${!query&&category===c.id}">${esc(categoryName(c))}</button>`).join('');
+ $('#categories').innerHTML=data.categories.filter(c=>c.active!==false&&!c.archived).map(c=>`<button type="button" data-category="${esc(c.id)}" aria-pressed="${!query&&category===c.id}">${esc(categoryName(c))}</button>`).join('');
  const terms=normalize(query).split(/\s+/).filter(Boolean);
- const products=data.products.filter(p=>{const c=data.categories.find(x=>x.id===p.category);const hay=normalize([field(p,'name'),field(p,'description'),field(p,'ingredients'),c?categoryName(c):''].join(' '));return terms.length?terms.every(term=>hay.includes(term)):p.category===category;});
+ const products=data.products.filter(p=>{const c=data.categories.find(x=>x.id===p.category);if(p.active===false||p.archived||!c||c.active===false||c.archived)return false;const hay=normalize([field(p,'name'),field(p,'description'),field(p,'ingredients'),categoryName(c)].join(' '));return terms.length?terms.every(term=>hay.includes(term)):p.category===category;});
  const list=$('#products');list.innerHTML=products.length?products.map(p=>`<a class="product" href="#platillo/${encodeURIComponent(p.id)}" aria-label="${esc(field(p,'name'))} · ${esc(t('details'))}">${photo(p)}<span><span class="product-name">${esc(field(p,'name'))}</span><span class="product-description">${esc(field(p,'description'))}</span><span class="product-meta">${esc(quantity(p))} · ${esc(t('quantityExample'))}</span></span><span class="product-price">$${money(p.price)}</span></a>`).join(''):`<p class="empty-search">${esc(t('noResults'))}</p>`;imageFallbacks(list);
 }
 function render(){
@@ -45,7 +45,7 @@ function render(){
   try{qrcode.stringToBytes=value=>Array.from(new TextEncoder().encode(value));const escapeWifi=value=>String(value).replaceAll(String.fromCharCode(92),String.fromCharCode(92,92)).replace(/([;,:"])/g,match=>String.fromCharCode(92)+match);const qr=qrcode(0,'M');qr.addData(`WIFI:T:WPA;S:${escapeWifi(data.wifi.ssid)};P:${escapeWifi(data.wifi.password)};;`);qr.make();$('#wifi-qr').innerHTML=qr.createSvgTag(4,16);}catch{$('#wifi-qr').textContent='QR —';}
   $('.review-stars').innerHTML=[1,2,3,4,5].map(n=>`<label><input type="radio" name="rating" value="${n}" ${rating===n?'checked':''}><span aria-hidden="true">★</span><span class="sr-only">${n} ${esc(t('star'))}</span></label>`).join('');
   renderProducts();
-  $('#promotion-list').innerHTML=data.promotions.map(p=>{const info=premium.promotions[p.id]||{},amount=typeof info.quantity==='object'?info.quantity[lang]:info.quantity;return `<a class="promotion promo-link" href="#promocion/${encodeURIComponent(p.id)}">${photo(info)}<div class="promotion-copy"><span class="promo-badge">${esc(t('promoBadge'))}</span><h2>${esc(promotionField(p,'title'))}</h2><p>${esc(promotionField(p,'text'))}</p><div class="promo-meta"><strong>$${money(info.price||0)} MXN</strong><span>${esc(amount||'')} · ${esc(t('quantityExample'))}</span><b>↗</b></div></div></a>`;}).join('');imageFallbacks($('#promotion-list'));renderDetail();
+  $('#promotion-list').innerHTML=data.promotions.filter(p=>p.active!==false&&!p.archived).map(p=>{const info=premium.promotions[p.id]||{},amount=typeof info.quantity==='object'?info.quantity[lang]:info.quantity;return `<a class="promotion promo-link" href="#promocion/${encodeURIComponent(p.id)}">${photo(info)}<div class="promotion-copy"><span class="promo-badge">${esc(t('promoBadge'))}</span><h2>${esc(promotionField(p,'title'))}</h2><p>${esc(promotionField(p,'text'))}</p><div class="promo-meta"><strong>$${money(info.price||0)} MXN</strong><span>${esc(amount||'')} · ${esc(t('quantityExample'))}</span><b>↗</b></div></div></a>`;}).join('');imageFallbacks($('#promotion-list'));renderDetail();
  }
  renderLinks();
 }
@@ -84,5 +84,5 @@ window.addEventListener('hashchange',showRoute);
 try{
  const json=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json();};
  const [loaded,en,fr,it,linkData,extras,refined]=await Promise.all([loadData(),json('./data/en.json'),json('./data/fr.json'),json('./data/it.json'),json('./data/links.json').catch(()=>({})),json('./data/premium.json'),json('./data/refinement.json')]);
- data=loaded;dictionaries={en:{ui:en},fr,it};links=linkData;premium=extras;refinement=refined;category=data.categories[0]?.id;showRoute();
+ data=loaded;dictionaries={en:{ui:en},fr,it};links=linkData;premium=extras;refinement=refined;category=data.categories.find(c=>c.active!==false&&!c.archived)?.id;showRoute();
 }catch{showRoute();$('#products').textContent=t('loadError');}

@@ -1,4 +1,4 @@
-import {loadData,saveData,resetData} from './data.js?v=20261204-refino1';
+import {loadData,saveData,resetData} from './data.js?v=20261204-platform1';
 const $=s=>document.querySelector(s); let data;
 const status = message => $('#status').textContent=message;
 function options(select,items,label){select.replaceChildren(...items.map(item=>{const o=document.createElement('option');o.value=item.id;o.textContent=label(item);return o;}));}
